@@ -1,0 +1,12 @@
+{
+  "name": "easeevents-workspace",
+  "version": "1.0.0",
+  "description": "EaseEvents All-in-One Runner",
+  "scripts": {
+    "dev": "npx concurrently --names \"BACKEND,FRONTEND\" --prefix-colors \"blue,green\" \"npm run dev --prefix EaseEvents-main/backend\" \"npm run dev --prefix EaseEvents-main/frontend/Event-management\"",
+    "start": "npm run dev"
+  },
+  "dependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
